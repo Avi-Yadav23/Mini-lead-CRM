@@ -1,0 +1,69 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@theme inline {
+  --color-background: #09090B;
+  --color-surface: #111113;
+  --color-elevated: #18181B;
+  --color-border: #27272A;
+  --color-hover: #1C1C1F;
+  
+  --color-primary-text: #FAFAFA;
+  --color-secondary-text: #A1A1AA;
+  --color-tertiary-text: #52525B;
+  
+  --color-accent-cyan: #00D4FF;
+  --color-accent-cyan-hover: #00AACF;
+  --color-accent-violet: #7C3AED;
+  --color-destructive: #EF4444;
+
+  --color-status-new: #3B82F6;
+  --color-status-contacted: #F59E0B;
+  --color-status-qualified: #8B5CF6;
+  --color-status-converted: #10B981;
+  --color-status-lost: #6B7280;
+
+  --color-foreground: #FAFAFA;
+  --color-card: #111113;
+  --color-card-foreground: #FAFAFA;
+  --color-popover: #18181B;
+  --color-popover-foreground: #FAFAFA;
+  --color-primary: #00D4FF;
+  --color-primary-foreground: #09090B;
+  --color-secondary: #1C1C1F;
+  --color-secondary-foreground: #FAFAFA;
+  --color-muted: #111113;
+  --color-muted-foreground: #A1A1AA;
+  --color-input: #111113;
+  --color-ring: rgba(0, 212, 255, 0.1);
+  
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+:root {
+  color-scheme: dark;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring;
+  }
+  body {
+    @apply bg-background text-primary-text font-sans antialiased;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  td {
+    font-variant-numeric: tabular-nums;
+  }
+  input, select, textarea {
+    @apply bg-surface text-primary-text border border-border rounded-md focus:border-accent-cyan focus:ring-[3px] focus:ring-accent-cyan/10 transition-all;
+  }
+}

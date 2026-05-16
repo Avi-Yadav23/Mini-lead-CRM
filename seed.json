@@ -1,0 +1,524 @@
+{
+  "leads": [
+    {
+      "id": "1",
+      "name": "Alice Johnson",
+      "email": "alice@example.com",
+      "phone": "+1-555-0101",
+      "status": "NEW",
+      "source": "website",
+      "created_at": "2024-11-01T09:00:00Z",
+      "updated_at": "2024-11-01T09:00:00Z"
+    },
+    {
+      "id": "2",
+      "name": "Bob Smith",
+      "email": "bob.smith@acme.co",
+      "phone": "555-1234",
+      "status": "CONTACTED",
+      "source": "referral",
+      "created_at": "2024-11-02T10:30:00Z",
+      "updated_at": "2024-11-03T14:20:00Z"
+    },
+    {
+      "id": "3",
+      "name": "Charlie Davis",
+      "email": "cdavis@startup.io",
+      "phone": "+1-555-0303",
+      "status": "QUALIFIED",
+      "source": "cold_outreach",
+      "created_at": "2024-11-05T08:15:00Z",
+      "updated_at": "2024-11-10T11:45:00Z"
+    },
+    {
+      "id": "4",
+      "name": "Diana Prince",
+      "email": "diana@themyscira.gov",
+      "phone": "+1-555-0404",
+      "status": "CONVERTED",
+      "source": "conference",
+      "created_at": "2024-10-20T09:00:00Z",
+      "updated_at": "2024-11-15T16:00:00Z"
+    },
+    {
+      "id": "5",
+      "name": "Evan Wright",
+      "email": "evan.wright@example.com",
+      "phone": "+1-555-0505",
+      "status": "LOST",
+      "source": "website",
+      "created_at": "2024-11-01T12:00:00Z",
+      "updated_at": "2024-11-05T09:30:00Z"
+    },
+    {
+      "id": "6",
+      "name": "Fiona Gallagher",
+      "email": "fgallagher@mediaco.com",
+      "phone": "+1-555-0606",
+      "status": "NEW",
+      "source": "referral",
+      "created_at": "2024-11-06T08:00:00Z",
+      "updated_at": "2024-11-06T08:00:00Z"
+    },
+    {
+      "id": "7",
+      "name": "George Kim",
+      "email": "gkim@techbridge.io",
+      "phone": "+1-555-0707",
+      "status": "CONTACTED",
+      "source": "cold_outreach",
+      "created_at": "2024-11-07T09:15:00Z",
+      "updated_at": "2024-11-08T10:00:00Z"
+    },
+    {
+      "id": "8",
+      "name": "Hannah Lee",
+      "email": "hlee@ventures.vc",
+      "phone": "+1-555-0808",
+      "status": "QUALIFIED",
+      "source": "conference",
+      "created_at": "2024-11-08T14:00:00Z",
+      "updated_at": "2024-11-12T16:30:00Z"
+    },
+    {
+      "id": "9",
+      "name": "Ivan Torres",
+      "email": "ivan.torres@cloudnine.com",
+      "phone": "+1-555-0909",
+      "status": "NEW",
+      "source": "website",
+      "created_at": "2024-11-09T11:00:00Z",
+      "updated_at": "2024-11-09T11:00:00Z"
+    },
+    {
+      "id": "10",
+      "name": "Julia Chen",
+      "email": "jchen@datalab.ai",
+      "phone": "+1-555-1010",
+      "status": "CONVERTED",
+      "source": "referral",
+      "created_at": "2024-10-25T08:30:00Z",
+      "updated_at": "2024-11-14T15:00:00Z"
+    },
+    {
+      "id": "11",
+      "name": "Kevin Park",
+      "email": "kevin.park@nexusgroup.com",
+      "phone": "+1-555-1111",
+      "status": "CONTACTED",
+      "source": "cold_outreach",
+      "created_at": "2024-11-10T10:00:00Z",
+      "updated_at": "2024-11-11T09:00:00Z"
+    },
+    {
+      "id": "12",
+      "name": "Laura Martinez",
+      "email": "lmartinez@brightspark.co",
+      "phone": "+1-555-1212",
+      "status": "LOST",
+      "source": "website",
+      "created_at": "2024-10-28T13:00:00Z",
+      "updated_at": "2024-11-04T11:00:00Z"
+    },
+    {
+      "id": "13",
+      "name": "Michael Brown",
+      "email": "mbrown@innovatech.dev",
+      "phone": "+1-555-1313",
+      "status": "NEW",
+      "source": "conference",
+      "created_at": "2024-11-11T08:45:00Z",
+      "updated_at": "2024-11-11T08:45:00Z"
+    },
+    {
+      "id": "14",
+      "name": "Nina Patel",
+      "email": "nina.patel@fundrise.io",
+      "phone": "+1-555-1414",
+      "status": "QUALIFIED",
+      "source": "referral",
+      "created_at": "2024-11-03T12:00:00Z",
+      "updated_at": "2024-11-09T14:00:00Z"
+    },
+    {
+      "id": "15",
+      "name": "Omar Sharif",
+      "email": "osharif@globalreach.net",
+      "phone": "+1-555-1515",
+      "status": "CONTACTED",
+      "source": "cold_outreach",
+      "created_at": "2024-11-12T10:30:00Z",
+      "updated_at": "2024-11-13T09:15:00Z"
+    },
+    {
+      "id": "16",
+      "name": "Priya Nair",
+      "email": "priya.nair@alphastacks.com",
+      "phone": "+1-555-1616",
+      "status": "NEW",
+      "source": "website",
+      "created_at": "2024-11-13T09:00:00Z",
+      "updated_at": "2024-11-13T09:00:00Z"
+    },
+    {
+      "id": "17",
+      "name": "Quinn Adams",
+      "email": "quinn@freshleads.io",
+      "phone": "+1-555-1717",
+      "status": "CONVERTED",
+      "source": "conference",
+      "created_at": "2024-10-22T08:00:00Z",
+      "updated_at": "2024-11-08T17:00:00Z"
+    },
+    {
+      "id": "18",
+      "name": "Rachel Green",
+      "email": "rgreen@stylehaus.com",
+      "phone": "+1-555-1818",
+      "status": "LOST",
+      "source": "referral",
+      "created_at": "2024-10-30T14:00:00Z",
+      "updated_at": "2024-11-06T10:30:00Z"
+    },
+    {
+      "id": "19",
+      "name": "Samuel Brooks",
+      "email": "sbrooks@peakperfomance.co",
+      "phone": "+1-555-1919",
+      "status": "QUALIFIED",
+      "source": "cold_outreach",
+      "created_at": "2024-11-04T11:30:00Z",
+      "updated_at": "2024-11-11T13:45:00Z"
+    },
+    {
+      "id": "20",
+      "name": "Tina Foster",
+      "email": "tfoster@skyrocket.io",
+      "phone": "+1-555-2020",
+      "status": "NEW",
+      "source": "website",
+      "created_at": "2024-11-14T09:00:00Z",
+      "updated_at": "2024-11-14T09:00:00Z"
+    },
+    {
+      "id": "21",
+      "name": "Uma Shankar",
+      "email": "uma.shankar@analytix.in",
+      "phone": "+1-555-2121",
+      "status": "CONTACTED",
+      "source": "conference",
+      "created_at": "2024-11-06T13:00:00Z",
+      "updated_at": "2024-11-07T10:00:00Z"
+    },
+    {
+      "id": "22",
+      "name": "Victor Hale",
+      "email": "vhale@revenueplus.com",
+      "phone": "+1-555-2222",
+      "status": "QUALIFIED",
+      "source": "referral",
+      "created_at": "2024-11-07T08:00:00Z",
+      "updated_at": "2024-11-13T12:00:00Z"
+    },
+    {
+      "id": "23",
+      "name": "Wendy Clark",
+      "email": "wclark@greenfield.org",
+      "phone": "+1-555-2323",
+      "status": "CONVERTED",
+      "source": "website",
+      "created_at": "2024-10-18T10:00:00Z",
+      "updated_at": "2024-11-10T15:30:00Z"
+    },
+    {
+      "id": "24",
+      "name": "Xander Wolf",
+      "email": "xwolf@midnight.dev",
+      "phone": "+1-555-2424",
+      "status": "NEW",
+      "source": "cold_outreach",
+      "created_at": "2024-11-15T08:30:00Z",
+      "updated_at": "2024-11-15T08:30:00Z"
+    },
+    {
+      "id": "25",
+      "name": "Yara Hussain",
+      "email": "yhussain@crescent.ae",
+      "phone": "+1-555-2525",
+      "status": "LOST",
+      "source": "conference",
+      "created_at": "2024-11-02T09:30:00Z",
+      "updated_at": "2024-11-07T14:00:00Z"
+    },
+    {
+      "id": "26",
+      "name": "Zach Turner",
+      "email": "zturner@boldmoves.co",
+      "phone": "+1-555-2626",
+      "status": "CONTACTED",
+      "source": "referral",
+      "created_at": "2024-11-09T14:30:00Z",
+      "updated_at": "2024-11-10T11:00:00Z"
+    },
+    {
+      "id": "27",
+      "name": "Amy Nguyen",
+      "email": "amy.nguyen@pixelworks.io",
+      "phone": "+1-555-2727",
+      "status": "NEW",
+      "source": "website",
+      "created_at": "2024-11-15T10:00:00Z",
+      "updated_at": "2024-11-15T10:00:00Z"
+    },
+    {
+      "id": "28",
+      "name": "Brian O'Connor",
+      "email": "boconnor@quicksale.com",
+      "phone": "+1-555-2828",
+      "status": "QUALIFIED",
+      "source": "cold_outreach",
+      "created_at": "2024-11-05T15:00:00Z",
+      "updated_at": "2024-11-12T10:30:00Z"
+    },
+    {
+      "id": "29",
+      "name": "Clara Reyes",
+      "email": "creyes@solarlabs.com",
+      "phone": "+1-555-2929",
+      "status": "CONVERTED",
+      "source": "conference",
+      "created_at": "2024-10-15T09:00:00Z",
+      "updated_at": "2024-11-05T16:00:00Z"
+    },
+    {
+      "id": "30",
+      "name": "Derek Stone",
+      "email": "dstone@rocksolid.io",
+      "phone": "+1-555-3030",
+      "status": "LOST",
+      "source": "referral",
+      "created_at": "2024-10-31T11:00:00Z",
+      "updated_at": "2024-11-08T09:00:00Z"
+    },
+    {
+      "id": "31",
+      "name": "Elena Vasquez",
+      "email": "evasquez@novatech.mx",
+      "phone": "+1-555-3131",
+      "status": "NEW",
+      "source": "website",
+      "created_at": "2024-11-16T08:00:00Z",
+      "updated_at": "2024-11-16T08:00:00Z"
+    },
+    {
+      "id": "32",
+      "name": "Frank Okafor",
+      "email": "fokafor@zeniith.ng",
+      "phone": "+1-555-3232",
+      "status": "CONTACTED",
+      "source": "cold_outreach",
+      "created_at": "2024-11-10T12:00:00Z",
+      "updated_at": "2024-11-11T15:00:00Z"
+    },
+    {
+      "id": "33",
+      "name": "Grace Liu",
+      "email": "gliu@finedge.com",
+      "phone": "+1-555-3333",
+      "status": "QUALIFIED",
+      "source": "conference",
+      "created_at": "2024-11-06T10:00:00Z",
+      "updated_at": "2024-11-14T13:00:00Z"
+    },
+    {
+      "id": "34",
+      "name": "Henry Walsh",
+      "email": "hwalsh@crownmarkets.uk",
+      "phone": "+1-555-3434",
+      "status": "NEW",
+      "source": "referral",
+      "created_at": "2024-11-17T09:30:00Z",
+      "updated_at": "2024-11-17T09:30:00Z"
+    },
+    {
+      "id": "35",
+      "name": "Iris Chan",
+      "email": "iris.chan@zenith.hk",
+      "phone": "+1-555-3535",
+      "status": "CONVERTED",
+      "source": "website",
+      "created_at": "2024-10-12T08:00:00Z",
+      "updated_at": "2024-11-02T14:00:00Z"
+    },
+    {
+      "id": "36",
+      "name": "Jason Mercer",
+      "email": "jmercer@bluewave.com",
+      "phone": "+1-555-3636",
+      "status": "CONTACTED",
+      "source": "cold_outreach",
+      "created_at": "2024-11-11T11:00:00Z",
+      "updated_at": "2024-11-12T09:30:00Z"
+    },
+    {
+      "id": "37",
+      "name": "Karen Bloom",
+      "email": "kbloom@springboard.co",
+      "phone": "+1-555-3737",
+      "status": "LOST",
+      "source": "conference",
+      "created_at": "2024-11-01T14:00:00Z",
+      "updated_at": "2024-11-06T16:00:00Z"
+    },
+    {
+      "id": "38",
+      "name": "Leo Fontaine",
+      "email": "lfontaine@artisans.fr",
+      "phone": "+1-555-3838",
+      "status": "NEW",
+      "source": "referral",
+      "created_at": "2024-11-18T08:00:00Z",
+      "updated_at": "2024-11-18T08:00:00Z"
+    },
+    {
+      "id": "39",
+      "name": "Maya Johansson",
+      "email": "mjohansson@nordicventures.se",
+      "phone": "+1-555-3939",
+      "status": "QUALIFIED",
+      "source": "website",
+      "created_at": "2024-11-08T13:00:00Z",
+      "updated_at": "2024-11-15T11:30:00Z"
+    },
+    {
+      "id": "40",
+      "name": "Nate Collier",
+      "email": "ncollier@streamlineops.com",
+      "phone": "+1-555-4040",
+      "status": "CONTACTED",
+      "source": "cold_outreach",
+      "created_at": "2024-11-12T09:00:00Z",
+      "updated_at": "2024-11-13T14:00:00Z"
+    },
+    {
+      "id": "41",
+      "name": "Olivia Scott",
+      "email": "oscott@marketpulse.io",
+      "phone": "+1-555-4141",
+      "status": "CONVERTED",
+      "source": "conference",
+      "created_at": "2024-10-08T10:00:00Z",
+      "updated_at": "2024-10-28T15:00:00Z"
+    },
+    {
+      "id": "42",
+      "name": "Patrick Dunn",
+      "email": "pdunn@irishtech.ie",
+      "phone": "+1-555-4242",
+      "status": "NEW",
+      "source": "referral",
+      "created_at": "2024-11-19T08:30:00Z",
+      "updated_at": "2024-11-19T08:30:00Z"
+    },
+    {
+      "id": "43",
+      "name": "Queenie Santos",
+      "email": "qsantos@tropicaldata.ph",
+      "phone": "+1-555-4343",
+      "status": "LOST",
+      "source": "website",
+      "created_at": "2024-11-03T09:00:00Z",
+      "updated_at": "2024-11-09T10:00:00Z"
+    },
+    {
+      "id": "44",
+      "name": "Ryan Chambers",
+      "email": "rchambers@nextstep.com",
+      "phone": "+1-555-4444",
+      "status": "QUALIFIED",
+      "source": "cold_outreach",
+      "created_at": "2024-11-09T08:00:00Z",
+      "updated_at": "2024-11-16T12:00:00Z"
+    },
+    {
+      "id": "45",
+      "name": "Sophia Bauer",
+      "email": "sbauer@alpinegrowth.de",
+      "phone": "+1-555-4545",
+      "status": "CONTACTED",
+      "source": "conference",
+      "created_at": "2024-11-13T10:30:00Z",
+      "updated_at": "2024-11-14T09:00:00Z"
+    },
+    {
+      "id": "46",
+      "name": "Theo Papadopoulos",
+      "email": "tpapadopoulos@aegean.gr",
+      "phone": "+1-555-4646",
+      "status": "NEW",
+      "source": "referral",
+      "created_at": "2024-11-20T09:00:00Z",
+      "updated_at": "2024-11-20T09:00:00Z"
+    },
+    {
+      "id": "47",
+      "name": "Ursula Klein",
+      "email": "uklein@futureframe.de",
+      "phone": "+1-555-4747",
+      "status": "CONVERTED",
+      "source": "website",
+      "created_at": "2024-10-05T08:00:00Z",
+      "updated_at": "2024-10-25T16:00:00Z"
+    },
+    {
+      "id": "48",
+      "name": "Vincent Moreau",
+      "email": "vmoreau@lumiere.fr",
+      "phone": "+1-555-4848",
+      "status": "QUALIFIED",
+      "source": "cold_outreach",
+      "created_at": "2024-11-10T14:00:00Z",
+      "updated_at": "2024-11-17T11:00:00Z"
+    },
+    {
+      "id": "49",
+      "name": "Willa Thornton",
+      "email": "wthorton@meadowsfi.com",
+      "phone": "+1-555-4949",
+      "status": "LOST",
+      "source": "conference",
+      "created_at": "2024-11-04T13:00:00Z",
+      "updated_at": "2024-11-10T09:00:00Z"
+    },
+    {
+      "id": "50",
+      "name": "Xerxes Mistry",
+      "email": "xmistry@parsgroup.in",
+      "phone": "+1-555-5050",
+      "status": "NEW",
+      "source": "referral",
+      "created_at": "2024-11-21T08:00:00Z",
+      "updated_at": "2024-11-21T08:00:00Z"
+    },
+    {
+      "id": "51",
+      "name": "Yasmine Belkacem",
+      "email": "ybelkacem@atlastech.dz",
+      "phone": "+1-555-5151",
+      "status": "CONTACTED",
+      "source": "website",
+      "created_at": "2024-11-14T11:00:00Z",
+      "updated_at": "2024-11-15T10:30:00Z"
+    },
+    {
+      "id": "52",
+      "name": "Zara Osei",
+      "email": "zosei@goldcoast.gh",
+      "phone": "+1-555-5252",
+      "status": "QUALIFIED",
+      "source": "cold_outreach",
+      "created_at": "2024-11-11T09:00:00Z",
+      "updated_at": "2024-11-18T13:00:00Z"
+    }
+  ]
+}
